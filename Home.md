@@ -1,5 +1,3 @@
-Welcome to the Javascript-API wiki!
-
 * 
 
 Event in Javascript:
